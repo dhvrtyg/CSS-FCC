@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    padding: 10%;
+    font-size: 2rem;
+    font-family: "Edu NSW ACT Cursive", cursive;
+}  
+
+
+a {
+    color: hsl(195, 82%, 60%);
+}
+
+a:visited {
+    color: plum;
+
+}
+
+
+
+a:hover, a:focus{
+    color: hsl(195, 40%, 55%);
+    background: gold;
+}
+
+a:active {
+    color: darkred;
+}
